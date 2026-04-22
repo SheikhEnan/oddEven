@@ -1,0 +1,22 @@
+.back{
+    background-color: cadetblue;
+    width: 360px;
+    text-align: center;
+    border-radius: 10px;
+    padding-bottom: 10px;
+}
+.checker{
+    background-color: chocolate;
+    padding-top: 5px;
+    padding-bottom: 5px;
+    border-radius: 10px;
+    width: 340px;
+    margin-left: 10px;
+
+}
+.checker button:hover{
+background-color:chocolate;
+border: 1px solid;
+border-radius: 20px;
+color: aliceblue;
+}
